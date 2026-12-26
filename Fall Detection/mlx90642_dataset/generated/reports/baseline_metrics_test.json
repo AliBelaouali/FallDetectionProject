@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "accuracy": 0.9286,
+  "fall_recall": 0.7708,
+  "specificity": 0.9917,
+  "fall_precision": 0.9737,
+  "fall_f1": 0.8605,
+  "tn": 119,
+  "fp": 1,
+  "fn": 11,
+  "tp": 37,
+  "false_alarm_rate_per_sequence": 0.0083
+}

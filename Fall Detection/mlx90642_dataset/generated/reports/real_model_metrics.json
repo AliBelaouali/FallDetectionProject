@@ -1,0 +1,76 @@
+{
+  "source": "REAL_MLX90642",
+  "files_used": 13,
+  "windows": 413,
+  "train_windows": 215,
+  "test_windows": 198,
+  "test_files": [
+    "empty\\real_002_empty_2941506.csv",
+    "falled\\real_002_falled_5262701.csv",
+    "falling\\real_001_falling_7706246.csv",
+    "lying\\real_002_lying_1797276670175.csv",
+    "sitting\\real_002_sitting_4039849.csv",
+    "walking\\real_002_walking_3713643.csv"
+  ],
+  "test_method": "stratified recording holdout",
+  "classes": [
+    "EMPTY",
+    "FALLEN",
+    "FALLING",
+    "LYING",
+    "SITTING",
+    "STANDING"
+  ],
+  "window_frames": 32,
+  "test_accuracy": 0.0505,
+  "test_confusion_matrix": [
+    [
+      10,
+      0,
+      23,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      16,
+      0,
+      0,
+      17
+    ],
+    [
+      0,
+      17,
+      0,
+      14,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      12,
+      0,
+      0,
+      21
+    ],
+    [
+      0,
+      4,
+      23,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      33,
+      0,
+      0,
+      0
+    ]
+  ]
+}

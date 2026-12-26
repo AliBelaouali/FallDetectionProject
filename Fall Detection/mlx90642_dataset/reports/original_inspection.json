@@ -1,0 +1,59 @@
+{
+  "zip_size_bytes": 2142975540,
+  "zip_entries": 324,
+  "thermal_csv_files": 126,
+  "total_frames": 228665,
+  "label_records": 126,
+  "labeled_intervals": 3302,
+  "label_counts": {
+    "active": 33,
+    "falled": 224,
+    "falling": 406,
+    "lying": 226,
+    "sit": 253,
+    "sitdown": 282,
+    "sleeping": 179,
+    "stand": 28,
+    "standup": 833,
+    "walk": 838
+  },
+  "sampled_timing_and_temperature": {
+    "20200626_154313_mlx90640_01_light_none.csv": {
+      "frames_sampled": 200,
+      "median_dt_s": 0.1281,
+      "min_dt_s": 0.0718,
+      "max_dt_s": 0.2656,
+      "temp_min_c": 24.61,
+      "temp_max_c": 35.7,
+      "temp_mean_c": 27.538,
+      "temp_std_c": 0.695
+    },
+    "20200626_154556_mlx90640_01_light_none.csv": {
+      "frames_sampled": 200,
+      "median_dt_s": 0.1281,
+      "min_dt_s": 0.0823,
+      "max_dt_s": 0.2027,
+      "temp_min_c": 23.72,
+      "temp_max_c": 34.94,
+      "temp_mean_c": 27.417,
+      "temp_std_c": 0.837
+    },
+    "20200626_155021_mlx90640_01_light_none.csv": {
+      "frames_sampled": 200,
+      "median_dt_s": 0.1282,
+      "min_dt_s": 0.0996,
+      "max_dt_s": 0.2598,
+      "temp_min_c": 23.99,
+      "temp_max_c": 36.23,
+      "temp_mean_c": 27.491,
+      "temp_std_c": 0.821
+    }
+  },
+  "readme_sensor_models": [
+    "MLX90640-BAA",
+    "HTPA 32x32d L2.1",
+    "Raspberry Pi Camera Module v2"
+  ],
+  "csv_data_sensor_present": "mlx90640",
+  "note": "Only MLX90640 CSV frames are present in this archive."
+}

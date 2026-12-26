@@ -1,0 +1,16 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.uv-cache/
+
+# Local secrets (Telegram bot token / chat id)
+telegram_local.json
+*.local.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

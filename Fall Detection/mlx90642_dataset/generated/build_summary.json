@@ -1,0 +1,21 @@
+{
+  "zip": "C:\\Users\\HP\\OneDrive\\Desktop\\IOT\\DetectionDesChutes\\FIR-Image-Action-Dataset.zip",
+  "origin": "SYNTHETIC_MLX90642_ADAPTED_FROM_MLX90640",
+  "seed": 42,
+  "sequences": 504,
+  "frames": 22241,
+  "per_class": {
+    "falling": 72,
+    "falled": 72,
+    "walking": 72,
+    "sitting": 72,
+    "sitdown": 72,
+    "lying": 72,
+    "sleeping": 72
+  },
+  "per_split": {
+    "train": 168,
+    "val": 168,
+    "test": 168
+  }
+}
