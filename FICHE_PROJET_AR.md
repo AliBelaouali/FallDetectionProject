@@ -238,7 +238,7 @@ test_accuracy = 0.0505
 ## 11. المستودع، Git، والأمان
 
 - **الاستنساخ:** `git clone https://github.com/AliBelaouali/FallDetectionProject.git` داخل `C:\Users\pc\Downloads\ENSAM\IOT\Project\Detection_chute_iot`.
-- **الالتزامات:** `4f0f33c` (Initial commit)، `d137a11` (Add files via upload)، ثم **`d8cf8f2`** الذي أضاف كامل مجلد `Fall Detection/` و`README.md` و`.gitignore` وحذف الأرشيف القديم `Fall Detection.zip` (5.5 MB) لأن محتواه أُدرج كملفات منفصلة ومُحدَّثة.
+- **الالتزامات:** `4f0f33c` (Initial commit)، `d137a11` (Add files via upload)، ثم **`d8cf8f2`** الذي أضاف كامل مجلد `Fall Detection/` و`README.md` و`.gitignore` وحذف الأرشيف القديم `Fall Detection.zip` (5.5 MB) لأن محتواه أُدرج كملفات منفصلة ومُحدَّثة، ثم **`df0c4f8`** الذي حذف الأرشيف المكرر `Fall Detection/fall_project.rar`، وأخيراً **`4d42c1e`** الذي أضاف هذه الفiche.
 - **`.gitignore`:** يستثني `.venv/`, `__pycache__/`, `*.py[cod]`, `.uv-cache/`, `telegram_local.json`, `*.local.json`, وملفات المحرر والنظام.
 - **الأمان:** أُزيل رمز Telegram من الكود المرفوع، لكن **`config.py` ما زال يحتوي على بيانات شبكة Wi-Fi اختبارية**؛ يُستحسن تفريغها أو نقلها إلى ملف محلي قبل مشاركة المستودع على نطاق أوسع، كما يُستحسن إبطال رمز بوت Telegram القديم وتوليد جديد.
 
@@ -319,7 +319,6 @@ Detection_chute_iot/
 ├── .gitignore                        # استثناء البيئات والكاش والأسرار
 ├── FICHE_PROJET_AR.md                # هذا الملف الشامل (عربي)
 └── Fall Detection/
-    ├── fall_project.rar              # أرشيف قديم للبرنامج
     ├── fall_project/
     │   ├── config.py                 # كل الثوابت والإعدادات (العتبات، Wi-Fi، I2C...)
     │   ├── mlx90642.py / i2c_bus.py  # تعامل المستشعر مع I2C
