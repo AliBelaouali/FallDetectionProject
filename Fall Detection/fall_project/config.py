@@ -5,8 +5,8 @@ the MicroPython device, then press reset. Nothing else needs editing.
 """
 
 # ---------------- Wi-Fi ----------------
-WIFI_SSID = "Orange-177D"
-WIFI_PASSWORD = "N7T7RD8A09F"
+WIFI_SSID = ""
+WIFI_PASSWORD = ""
 WIFI_TIMEOUT_MS = 12000
 
 # Legacy PC auto-collection settings. record_real.py now saves locally on the
